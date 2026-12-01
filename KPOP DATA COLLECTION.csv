@@ -1,101 +1,101 @@
-﻿Date,Time of day,Platform,Content type,Artist,Artist Category,Duration(mins),Time spent,Repeated?,Engagement
-Monday 12th Oct,Morning,Spotify,Music/song,Stray kids,Boy group,3,33,yes,Listened
-Monday 12th Oct,Morning,Tiktok,Fan edit,Multiple artists,Multiple artists,2,12,No,Multiple actions
-Monday 12th Oct,Afternoon,Youtube,Vlog,Ateez,Boy group,22,22,No,None
-Monday 12th Oct,Afternoon,Spotify,Music/Song,Multiple artists,Multiple artists,3,27,Yes,Listened
-Monday 12th Oct,Afternoon,Tiktok,News/update,Mutiple artists,General K-Pop,4,4,No,Shared
-Monday 12th Oct,Evening,Weverse,Livestream,Seventeen,Boy group,47,20,No,Liked
-Monday 12th Oct,Evening,Instagram,Idol post/photo,Xikers,Boy group,0,3,Yes,Multiple actions
-Tuesday 13th Oct,Morning,Spotify,Music/Song,Multiple artists,Multiple artists,3,47,Yes,Listened
-Tuesday 13th Oct,Morning,Tiktok,Dance challenge,Itzy,Girl group,1,1,No,Liked
-Tuesday 13th Oct,Afternoon,Tiktok,Fan edit,seventeen,Boy group,2,12,Yes,Multiple actions
-Tuesday 13th Oct,Afternoon,Instagram,Idol post/photo,Twice,Girl group,0,1,No,Liked
-Tuesday 13th Oct,Afternoon,Tiktok,Fan edit,Stray kids,Boy group,2,24,Yes,Multiple actions
-Tuesday 13th Oct,Evening,Spotify,Music/Song,Stray kids,Boy group,3,72,Yes,Listened
-Tuesday 13th Oct,Evening,Tiktok,Fan edit,Seventeen,Boy group,2,3,Yes,Liked
-Tuesday 13th Oct,Evening,Instagram,Idol post/photo,Ateez,Boy group,1,5,Yes,Shared
-Wednesday 14th Oct,Afternoon,Instagram,Idol post/photo,Ateez,Boy group,0,2,No,Multiple actions
-Wednesday 14th Oct,Afternoon,Weverse,Livestream,P1Harmony,Boy group,23,10,No,Liked
-Wednesday 14th Oct,Afternoon,Tiktok,Fan edit,Ateez,Boy group,5,5,No,Liked
-Wednesday 14th Oct,Afternoon,Tiktok,Fancam,Seventeen,Boy group,12,12,No,Multiple actions
-Wednesday 14th Oct,Evening,Instagram,Idol post/photo,Stray kids,Boy group,0,4,Yes,Shared
-Wednesday 14th Oct,Evening,Tiktok,Fan edit,Stray kids,Boy group,15,12,No,Shared
-Wednesday 14th Oct,Evening,Instagram,Idol post/photo,Twice,Girl group,0,2,Yes,Shared
-Wednesday 14th Oct,Late night,Spotify,Music/Song,Multiple artists,Multiple artists,3,10,No,Listened
-Thursday 15th Oct,Morning,Spotify,Music/Song,Stray kids,Boy group,3,21,Yes,Listened
-Thursday 15th Oct,Morning,Tiktok,Fan edit,Xikers,Boy group,2,6,Yes,Multiple actions
-Thursday 15th Oct,Afternoon,Tiktok,Dance challenge,Seventeen,Boy group,,,,
-Thursday 15th Oct,Evening,Youtube,Vlog,Seventeen,Boy group,,,,
-Thursday 15th Oct,Evening,Youtube,Vlog,Stray kids,Boy group,,,,
-Thursday 15th Oct,Evening,Instagram,Idol post/photo,Ateez,Boy group,,,,
-Thursday 15th Oct,Evening,Tiktok,Fan edit,Enhypen,Boy group,,,,
-Friday 16th Oct,Afternoon,Spotify,Music/song,Stray kids,Boy group,,,,
-Friday 16th Oct,Afternoon,Tiktok,News/update,,,,,,
-Friday 16th Oct,Afternoon,Spotify,Music/song,,,,,,
-Friday 16th Oct,Evening,Instagram,Idol post/photo,,,,,,
-Friday 16th Oct,Evening,Tiktok,Fan edit,,,,,,
-Friday 16th Oct,Evening,Youtube,Fancam ,,,,,,
-Friday 16th Oct,Late night,Tiktok,Fan edit,,,,,,
-Saturday 17th Oct,Morning,Tiktok,Fan edit,,,,,,
-Saturday 17th Oct,Morning,Instagram,Idol post/photo,,,,,,
-Saturday 17th Oct,Afternoon,Youtube,Vlog,,,,,,
-Saturday 17th Oct,Afternoon,Spotify,Music/song,,,,,,
-Saturday 17th Oct,Afternoon,Tiktok,News/update,,,,,,
-Saturday 17th Oct,Evening,Instagram,Idol post/photo,,,,,,
-Sunday 18th Oct,Afternoon,Weverse,Livestream,,,,,,
-Sunday 18th Oct,Afternoon,Tiktok,Fan edit,,,,,,
-Sunday 18th Oct,Afternoon,Instagram,Idol post/photo,,,,,,
-Sunday 18th Oct,Evening,Tiktok,Fan edit,,,,,,
-Sunday 18th Oct,Evening,Instagram,Idol post/photo,,,,,,
-Sunday 18th Oct,Evening,Youtube,Vlog,,,,,,
-Monday 19th Oct,Morning,Spotify,Music/song,,,,,,
-Monday 19th Oct,Morning,Tiktok,Fan edit,,,,,,
-Monday 19th Oct,Morning,Weverse,Livestream,,,,,,
-Monday 19th Oct,Afternoon,Tiktok,Fan edit,,,,,,
-Monday 19th Oct,Afternoon,Youtube,Music/song,,,,,,
-Monday 19th Oct,Afternoon,Spotify,Music/song,,,,,,
-Monday 19th Oct,Evening,Tiktok,News/update,,,,,,
-Tuesday 20th Oct,Morning,Spotify,Music/song,,,,,,
-Tuesday 20th Oct,Morning,Tiktok,Fan edit,,,,,,
-Tuesday 20th Oct,Morning,Instagram,Idol post/photo,,,,,,
-Tuesday 20th Oct,Afternoon,Tiktok,News/update,,,,,,
-Tuesday 20th Oct,Afternoon,Youtube,Fancam ,,,,,,
-Tuesday 20th Oct,Evening,Tiktok,Fan edit,,,,,,
-Tuesday 20th Oct,Evening,Instagram,Idol post/photo,,,,,,
-Tuesday 20th Oct,Evening,Spotify,Music/song,,,,,,
-Wednesday 21st Oct,Morning,Tiktok,Fan edit,,,,,,
-Wednesday 21st Oct,Morning,Instagram,Idol post/photo,,,,,,
-Wednesday 21st Oct,Morning,Tiktok,Fan edit,,,,,,
-Wednesday 21st Oct,Afternoon,Spotify,Music/song,,,,,,
-Wednesday 21st Oct,Evening,Youtube,Vlog,,,,,,
-Wednesday 21st Oct,Evening,Tiktok,News/update,,,,,,
-Wednesday 21st Oct,Late night,Instagram,Idol post/photo,,,,,,
-Wednesday 21st Oct,Late night,Tiktok,Fan edit,,,,,,
-Thursday 22nd Oct,Morning,Spotify,Music/song,,,,,,
-Thursday 22nd Oct,Morning,Tiktok,Fan edit,,,,,,
-Thursday 22nd Oct,Afternoon,Instagram,Idol post/photo,,,,,,
-Thursday 22nd Oct,Evening,Spotify,Music/song,,,,,,
-Thursday 22nd Oct,Evening,Tiktok,News/update,,,,,,
-Thursday 22nd Oct,Evening,Youtube,Vlog,,,,,,
-Thursday 22nd Oct,Late night,Tiktok,Fan edit,,,,,,
-Friday 23rd Oct,Morning,Spotify,Music/song,,,,,,
-Friday 23rd Oct,Morning,Tiktok,News/update,,,,,,
-Friday 23rd Oct,Afternoon,Youtube,Fancam ,,,,,,
-Friday 23rd Oct,Afternoon,Tiktok,Fan edit,,,,,,
-Friday 23rd Oct,Evening,Spotify,Music/song,,,,,,
-Friday 23rd Oct,Late night,Youtube,Vlog,,,,,,
-Friday 23rd Oct,Late night,Tiktok,Fan edit,,,,,,
-Saturday 24th Oct,Morning,Tiktok,News/update,,,,,,
-Saturday 24th Oct,Afternoon,Spotify,Music/song,,,,,,
-Saturday 24th Oct,Afternoon,Instagram,Idol post/photo,,,,,,
-Saturday 24th Oct,Afternoon,Tiktok,News/update,,,,,,
-Saturday 24th Oct,Evening,Instagram,Idol post/photo,,,,,,
-Saturday 24th Oct,Late night,Tiktok,Fan edit,,,,,,
-Saturday 24th Oct,Late night,Spotify,Music/song,,,,,,
-Sunday 25th Oct,Afternoon,Tiktok,News/update,,,,,,
-Sunday 25th Oct,Evening,Instagram,Idol post/photo,,,,,,
-Sunday 25th Oct,Evening,Tiktok,Fan edit,,,,,,
-Sunday 25th Oct,Evening,Youtube,Vlog,,,,,,
-Sunday 25th Oct,Late night,Weverse,Livestream,,,,,,
-Sunday 25th Oct,Late night,Tiktok,Fan edit,,,,,,
-Sunday 25th Oct,Late night,Instagram,Idol post/photo,,,,,,
+﻿Date,Time of day,Platform,Content type,Artist,Artist Category,Time spent,Repeated?,Engagement
+Monday 12th Oct,Morning,Spotify,Music/song,Stray kids,Boy group,33,yes,Listened
+Monday 12th Oct,Morning,Tiktok,Fan edit,Multiple artists,Multiple artists,12,No,Multiple actions
+Monday 12th Oct,Afternoon,Youtube,Vlog,Ateez,Boy group,22,No,None
+Monday 12th Oct,Afternoon,Spotify,Music/Song,Multiple artists,Multiple artists,27,Yes,Listened
+Monday 12th Oct,Afternoon,Tiktok,News/update,Mutiple artists,General K-Pop,4,No,Shared
+Monday 12th Oct,Evening,Weverse,Livestream,Seventeen,Boy group,20,No,Liked
+Monday 12th Oct,Evening,Instagram,Idol post/photo,Xikers,Boy group,3,Yes,Multiple actions
+Tuesday 13th Oct,Morning,Spotify,Music/Song,Multiple artists,Multiple artists,47,Yes,Listened
+Tuesday 13th Oct,Morning,Tiktok,Dance challenge,Itzy,Girl group,1,No,Liked
+Tuesday 13th Oct,Afternoon,Tiktok,Fan edit,seventeen,Boy group,12,Yes,Multiple actions
+Tuesday 13th Oct,Afternoon,Instagram,Idol post/photo,Twice,Girl group,1,No,Liked
+Tuesday 13th Oct,Afternoon,Tiktok,Fan edit,Stray kids,Boy group,24,Yes,Multiple actions
+Tuesday 13th Oct,Evening,Spotify,Music/Song,Stray kids,Boy group,72,Yes,Listened
+Tuesday 13th Oct,Evening,Tiktok,Fan edit,Seventeen,Boy group,3,Yes,Liked
+Tuesday 13th Oct,Evening,Instagram,Idol post/photo,Ateez,Boy group,5,Yes,Shared
+Wednesday 14th Oct,Afternoon,Instagram,Idol post/photo,Ateez,Boy group,2,No,Multiple actions
+Wednesday 14th Oct,Afternoon,Weverse,Livestream,P1Harmony,Boy group,10,No,Liked
+Wednesday 14th Oct,Afternoon,Tiktok,Fan edit,Ateez,Boy group,5,No,Liked
+Wednesday 14th Oct,Afternoon,Tiktok,Fancam,Seventeen,Boy group,12,No,Multiple actions
+Wednesday 14th Oct,Evening,Instagram,Idol post/photo,Stray kids,Boy group,4,Yes,Shared
+Wednesday 14th Oct,Evening,Tiktok,Fan edit,Stray kids,Boy group,12,No,Shared
+Wednesday 14th Oct,Evening,Instagram,Idol post/photo,Twice,Girl group,2,Yes,Shared
+Wednesday 14th Oct,Late night,Spotify,Music/Song,Multiple artists,Multiple artists,10,No,Listened
+Thursday 15th Oct,Morning,Spotify,Music/Song,Stray kids,Boy group,21,Yes,Listened
+Thursday 15th Oct,Morning,Tiktok,Fan edit,Xikers,Boy group,6,Yes,Multiple actions
+Thursday 15th Oct,Afternoon,Tiktok,Dance challenge,Seventeen,Boy group,,,
+Thursday 15th Oct,Evening,Youtube,Vlog,Seventeen,Boy group,,,
+Thursday 15th Oct,Evening,Youtube,Vlog,Stray kids,Boy group,,,
+Thursday 15th Oct,Evening,Instagram,Idol post/photo,Ateez,Boy group,,,
+Thursday 15th Oct,Evening,Tiktok,Fan edit,Enhypen,Boy group,,,
+Friday 16th Oct,Afternoon,Spotify,Music/song,Stray kids,Boy group,,,
+Friday 16th Oct,Afternoon,Tiktok,News/update,,,,,
+Friday 16th Oct,Afternoon,Spotify,Music/song,,,,,
+Friday 16th Oct,Evening,Instagram,Idol post/photo,,,,,
+Friday 16th Oct,Evening,Tiktok,Fan edit,,,,,
+Friday 16th Oct,Evening,Youtube,Fancam ,,,,,
+Friday 16th Oct,Late night,Tiktok,Fan edit,,,,,
+Saturday 17th Oct,Morning,Tiktok,Fan edit,,,,,
+Saturday 17th Oct,Morning,Instagram,Idol post/photo,,,,,
+Saturday 17th Oct,Afternoon,Youtube,Vlog,,,,,
+Saturday 17th Oct,Afternoon,Spotify,Music/song,,,,,
+Saturday 17th Oct,Afternoon,Tiktok,News/update,,,,,
+Saturday 17th Oct,Evening,Instagram,Idol post/photo,,,,,
+Sunday 18th Oct,Afternoon,Weverse,Livestream,,,,,
+Sunday 18th Oct,Afternoon,Tiktok,Fan edit,,,,,
+Sunday 18th Oct,Afternoon,Instagram,Idol post/photo,,,,,
+Sunday 18th Oct,Evening,Tiktok,Fan edit,,,,,
+Sunday 18th Oct,Evening,Instagram,Idol post/photo,,,,,
+Sunday 18th Oct,Evening,Youtube,Vlog,,,,,
+Monday 19th Oct,Morning,Spotify,Music/song,,,,,
+Monday 19th Oct,Morning,Tiktok,Fan edit,,,,,
+Monday 19th Oct,Morning,Weverse,Livestream,,,,,
+Monday 19th Oct,Afternoon,Tiktok,Fan edit,,,,,
+Monday 19th Oct,Afternoon,Youtube,Music/song,,,,,
+Monday 19th Oct,Afternoon,Spotify,Music/song,,,,,
+Monday 19th Oct,Evening,Tiktok,News/update,,,,,
+Tuesday 20th Oct,Morning,Spotify,Music/song,,,,,
+Tuesday 20th Oct,Morning,Tiktok,Fan edit,,,,,
+Tuesday 20th Oct,Morning,Instagram,Idol post/photo,,,,,
+Tuesday 20th Oct,Afternoon,Tiktok,News/update,,,,,
+Tuesday 20th Oct,Afternoon,Youtube,Fancam ,,,,,
+Tuesday 20th Oct,Evening,Tiktok,Fan edit,,,,,
+Tuesday 20th Oct,Evening,Instagram,Idol post/photo,,,,,
+Tuesday 20th Oct,Evening,Spotify,Music/song,,,,,
+Wednesday 21st Oct,Morning,Tiktok,Fan edit,,,,,
+Wednesday 21st Oct,Morning,Instagram,Idol post/photo,,,,,
+Wednesday 21st Oct,Morning,Tiktok,Fan edit,,,,,
+Wednesday 21st Oct,Afternoon,Spotify,Music/song,,,,,
+Wednesday 21st Oct,Evening,Youtube,Vlog,,,,,
+Wednesday 21st Oct,Evening,Tiktok,News/update,,,,,
+Wednesday 21st Oct,Late night,Instagram,Idol post/photo,,,,,
+Wednesday 21st Oct,Late night,Tiktok,Fan edit,,,,,
+Thursday 22nd Oct,Morning,Spotify,Music/song,,,,,
+Thursday 22nd Oct,Morning,Tiktok,Fan edit,,,,,
+Thursday 22nd Oct,Afternoon,Instagram,Idol post/photo,,,,,
+Thursday 22nd Oct,Evening,Spotify,Music/song,,,,,
+Thursday 22nd Oct,Evening,Tiktok,News/update,,,,,
+Thursday 22nd Oct,Evening,Youtube,Vlog,,,,,
+Thursday 22nd Oct,Late night,Tiktok,Fan edit,,,,,
+Friday 23rd Oct,Morning,Spotify,Music/song,,,,,
+Friday 23rd Oct,Morning,Tiktok,News/update,,,,,
+Friday 23rd Oct,Afternoon,Youtube,Fancam ,,,,,
+Friday 23rd Oct,Afternoon,Tiktok,Fan edit,,,,,
+Friday 23rd Oct,Evening,Spotify,Music/song,,,,,
+Friday 23rd Oct,Late night,Youtube,Vlog,,,,,
+Friday 23rd Oct,Late night,Tiktok,Fan edit,,,,,
+Saturday 24th Oct,Morning,Tiktok,News/update,,,,,
+Saturday 24th Oct,Afternoon,Spotify,Music/song,,,,,
+Saturday 24th Oct,Afternoon,Instagram,Idol post/photo,,,,,
+Saturday 24th Oct,Afternoon,Tiktok,News/update,,,,,
+Saturday 24th Oct,Evening,Instagram,Idol post/photo,,,,,
+Saturday 24th Oct,Late night,Tiktok,Fan edit,,,,,
+Saturday 24th Oct,Late night,Spotify,Music/song,,,,,
+Sunday 25th Oct,Afternoon,Tiktok,News/update,,,,,
+Sunday 25th Oct,Evening,Instagram,Idol post/photo,,,,,
+Sunday 25th Oct,Evening,Tiktok,Fan edit,,,,,
+Sunday 25th Oct,Evening,Youtube,Vlog,,,,,
+Sunday 25th Oct,Late night,Weverse,Livestream,,,,,
+Sunday 25th Oct,Late night,Tiktok,Fan edit,,,,,
+Sunday 25th Oct,Late night,Instagram,Idol post/photo,,,,,
