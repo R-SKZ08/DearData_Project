@@ -16,7 +16,7 @@
 //            Lightstick   (one day, holds many Observation objects)
 // =====================================================================
 import processing.sound.*;
-soundFile 
+SoundFile audio;
 
 final String[] RAW = {
   "12|Morning|Spotify|Music/song|Stray Kids|Boy group|33|Yes|Listened",
@@ -185,6 +185,9 @@ void loadData() {
     s.layout();
   }
   println("Observations loaded: " + RAW.length);
+
+  audio=new SoundFile(this, "Audio.wav");
+  audio.play();
 }
 
 void draw() {
