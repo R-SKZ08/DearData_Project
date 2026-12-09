@@ -46,6 +46,46 @@ The development will include:
 
 The visualisation should allow viewers to explore my k-pop consumption differs from different platforms, contents types and times of day.
 
+**Part 2 Final Visualisation**
+
+For my final project, I developed my inital sketch into an interactive visualisation.
+I decided to use mini lightsticks to represent my data because they are improtant in K-Pop and in the fandom culture. Each lightstick represents one day, with two rows with seven lightstick to show the 14 days I collected data.
+
+Each observation is shown as a symbol inside a lightstick. I used different elements to represent each of my observations:
+
+* Colour: what platform I used
+* Shape: the type of content
+* Position: shows the time of day
+* Rings: the type of engagement
+* Glow: whether I repeated the content.
+
+I also added an panel at the bottom of my sketch so when someone hovers over a symbol, they can see the detail of that entry and when they click on it, it keeps the information displayed.
+
+**SCAMPER**
+
+I used SCAMPER to think about different ways I could develop my visualisation and make it more interesting.
+
+S – Substitute
+Instead of using a bar chart or graph, I used miniature lightsticks to display my data. I wanted to use something that connected more closely to my interest in K-pop.
+
+C – Combine
+I combined different pieces of information into one symbol. For example, colour represents the platform and the shape represents the content type. This allowed me to show several details at once.
+
+A – Adapt
+I took inspiration from actual K-pop lightsticks and adapted their appearance for my project. I used the idea of lightsticks to represent each day of my data collection.
+
+M – Modify
+I changed the purpose and appearance of a lightstick so it could hold multiple observations. I divided each one into four rows to represent morning, afternoon, evening and late night.
+
+P – Put to another use
+Lightsticks are used by fans at concerts, but I gave them a different purpose by using them to display my K-pop consumption data.
+
+E – Eliminate
+I avoided using separate graphs for every category. Instead, I combined the information into individual symbols. I also used an information panel to show extra details without overcrowding the visualisation.
+
+R – Rearrange
+I arranged the lightsticks into two rows of seven to represent the 14 days. I also organised the observations inside each lightstick by time of day, making it easier to compare my activity throughout the two weeks.
+
 **Tools used**
 
 * Microsoft Excel: Recording, organising and analysing my observations
@@ -58,3 +98,5 @@ This repository will contain the files and resources developed throughout the pr
 
 * README.md - Project overview
 * KPOP DATA COLLECTION.csv - Collected observations
+* Processing sketch - The code for my visualisation
+* Audio.wav - Audio file I used int he sketch.
