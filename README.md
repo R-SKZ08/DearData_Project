@@ -66,24 +66,31 @@ I also added an panel at the bottom of my sketch so when someone hovers over a s
 I used SCAMPER to think about different ways I could develop my visualisation and make it more interesting.
 
 S – Substitute
+
 Instead of using a bar chart or graph, I used miniature lightsticks to display my data. I wanted to use something that connected more closely to my interest in K-pop.
 
 C – Combine
+
 I combined different pieces of information into one symbol. For example, colour represents the platform and the shape represents the content type. This allowed me to show several details at once.
 
 A – Adapt
+
 I took inspiration from actual K-pop lightsticks and adapted their appearance for my project. I used the idea of lightsticks to represent each day of my data collection.
 
 M – Modify
+
 I changed the purpose and appearance of a lightstick so it could hold multiple observations. I divided each one into four rows to represent morning, afternoon, evening and late night.
 
 P – Put to another use
+
 Lightsticks are used by fans at concerts, but I gave them a different purpose by using them to display my K-pop consumption data.
 
 E – Eliminate
+
 I avoided using separate graphs for every category. Instead, I combined the information into individual symbols. I also used an information panel to show extra details without overcrowding the visualisation.
 
 R – Rearrange
+
 I arranged the lightsticks into two rows of seven to represent the 14 days. I also organised the observations inside each lightstick by time of day, making it easier to compare my activity throughout the two weeks.
 
 **Tools used**
