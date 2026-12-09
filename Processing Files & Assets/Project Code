@@ -1,24 +1,23 @@
-// =====================================================================
 //  100 LIGHTS, 14 DAYS  -  My K-pop Consumption Diary (Dear Data 100)
-//  12 - 25 October 2026 : 100 observations
-//
+//  12 - 25 October 2026 = 100 observations
+
 //  VISUAL ENCODING (each observation = one symbol on a daily lightstick)
 //    Day (date)        -> which lightstick (2 weeks x 7 days)
-//    Time of day       -> row inside the lightstick (top = Morning ... bottom = Late night)
+//    Time of day       -> row inside the lightstick (top = Morning | bottom = Late night)
 //    Platform          -> colour
 //    Content type      -> shape
 //    Time spent (mins) -> size of the symbol
-//    Repeated?         -> soft glow halo around symbol (Yes) / none (No)
-//    Engagement        -> ring style  (see legend at the bottom)
+//    Repeated?         -> glow around symbol (Yes) / none (No)
+//    Engagement        -> ring style
 //    Artist / category -> shown in the info panel when you hover / click
 //
 //  CLASSES:  Observation  (one data item)
 //            Lightstick   (one day, holds many Observation objects)
-// =====================================================================
+
 import processing.sound.*;
 SoundFile audio;
 
-final String[] RAW = {
+String[] RAW = {
   "12|Morning|Spotify|Music/song|Stray Kids|Boy group|33|Yes|Listened",
   "12|Morning|TikTok|Fan edit|Multiple artists|Multiple artists|12|No|Multiple actions",
   "12|Afternoon|YouTube|Vlog|Ateez|Boy group|22|No|None",
@@ -121,12 +120,12 @@ final String[] RAW = {
   "25|Late night|Instagram|Idol post/photo|Stray Kids|Boy group|12|Yes|Liked"
 };
 
-final String[] TIMES = {"Morning", "Afternoon", "Evening", "Late night"};
-final String[] PLATFORMS = {"Spotify", "TikTok", "YouTube", "Instagram", "Weverse"};
-final String[] TYPES = {"Music/song", "Fan edit", "Vlog", "News/update",
+String[] TIMES = {"Morning", "Afternoon", "Evening", "Late night"};
+String[] PLATFORMS = {"Spotify", "TikTok", "YouTube", "Instagram", "Weverse"};
+String[] TYPES = {"Music/song", "Fan edit", "Vlog", "News/update",
   "Livestream", "Idol post/photo", "Dance challenge", "Fancam"};
-final String[] ENGAGEMENTS = {"Liked", "Listened", "Shared", "Multiple actions", "None"};
-final String[] WEEKDAYS = {"Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"};
+String[] ENGAGEMENTS = {"Liked", "Listened", "Shared", "Multiple actions", "None"};
+String[] WEEKDAYS = {"Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"};
 
 color[] platCols;
 
@@ -148,16 +147,16 @@ PFont fontReg, fontBold;
 void setup() {
   size(1000, 800);
   smooth(4);
-  BG = color(28, 20, 37);          // Main background
-  PANEL = color(45, 32, 54);       // Information panel
+  BG = color(28, 20, 37);
+  PANEL = color(45, 32, 54);
 
-  PURPLE = color(210, 169, 224);   // Soft plum
-  LILAC = color(246, 207, 252);    // Light lilac
+  PURPLE = color(210, 169, 224);
+  LILAC = color(246, 207, 252);
 
-  TEXT_MAIN = color(255, 242, 246);  // Main text
-  TEXT_SOFT = color(232, 213, 229);  // Secondary text
-  TEXT_MUTED = color(190, 166, 190); // Subtitles
-  LINE_COL = color(105, 77, 111);    // Dividers
+  TEXT_MAIN = color(255, 242, 246);
+  TEXT_SOFT = color(232, 213, 229);
+  TEXT_MUTED = color(190, 166, 190);
+  LINE_COL = color(105, 77, 111);
 
   platCols = new color[] {
     color(85, 220, 140), // Spotify
@@ -171,7 +170,7 @@ void setup() {
   loadData();
 }
 
-// ---------- build objects from the raw data ----------
+// build objects from the raw data
 void loadData() {
   for (int i = 0; i < 14; i++) {
     sticks.add(new Lightstick(12 + i, i));
@@ -216,7 +215,7 @@ void draw() {
   line(140, 85, width - 50, 85);
   line(140, 335, width - 50, 335);
 
-  // find hovered observation
+  // hovered observation
   hovered = null;
   for (Lightstick s : sticks) {
     for (Observation o : s.obs) {
@@ -225,7 +224,7 @@ void draw() {
   }
   cursor(hovered != null ? HAND : ARROW);
 
-  // draw lightsticks (and the symbols inside them)
+  // draw lightsticks and the symbols
   for (Lightstick s : sticks) {
     s.display();
   }
@@ -238,7 +237,7 @@ void mousePressed() {
   locked = hovered;   // click a symbol to lock it, click empty space to clear
 }
 
-// ---------- legend ----------
+// legend
 void drawLegend() {
   noStroke();
   textFont(fontReg);
@@ -294,7 +293,7 @@ void drawLegend() {
   text("size = minutes", x + 130, 677);
 }
 
-// ---------- info panel (hover or click) ----------
+// info panel (hover or click)
 void drawInfoPanel() {
   Observation o = (hovered != null) ? hovered : locked;
   stroke(75, 70, 110);
@@ -307,7 +306,7 @@ void drawInfoPanel() {
     fill(150, 140, 185);
     textFont(fontReg);
     textSize(14);
-    text("Hover over a symbol to read that observation, click to lock it.", 75, 742);
+    text("Hover over a symbol to read an observation, click to lock it.", 75, 742);
     return;
   }
   fill(o.col);
@@ -383,9 +382,9 @@ void star(float rOuter, float rInner) {
   endShape(CLOSE);
 }
 
-// ring styles for engagement (also used by the legend)
+// ring styles for engagement
 // Liked = no ring | Listened = thin ring | Shared = dashed ring
-// Multiple actions = double ring | None = hollow symbol (no ring)
+// Multiple actions = double ring | None = no ring
 void drawEngagement(String eng, float s, color c) {
   float d = s + 9;
   noFill();
@@ -402,7 +401,7 @@ void drawEngagement(String eng, float s, color c) {
     ellipse(0, 0, d, d);
     ellipse(0, 0, d + 6, d + 6);
   }
-  // symbol itself
+  // the symbol
   if (eng.equals("None")) {
     noFill();
     stroke(c);
@@ -422,7 +421,6 @@ class Observation {
   boolean repeated;
 
   int slot;                // row 0..3
-  int platIndex;
   color col;
   float x, y, size;
 
@@ -438,8 +436,7 @@ class Observation {
     engagement  = p[8];
 
     slot = indexOf(TIMES, timeOfDay);
-    platIndex = indexOf(PLATFORMS, platform);
-    col  = platCols[platIndex];
+    col  = platCols[indexOf(PLATFORMS, platform)];
     size = map(sqrt(mins), 1, sqrt(72), 8, 18);   // minutes -> size
   }
 
@@ -521,13 +518,7 @@ class Lightstick {
     obs.add(o);
   }
 
-  int totalMinutes() {
-    int t = 0;
-    for (Observation o : obs) t += o.mins;
-    return t;
-  }
-
-  // position each symbol: row = time of day, spread evenly along the row
+  // position each symbol: row = time of day
   void layout() {
     for (int s = 0; s < 4; s++) {
       ArrayList<Observation> row = new ArrayList<Observation>();
@@ -563,7 +554,7 @@ class Lightstick {
       rect(cx - headW / 2 + 8, y0 + 6 + rowH * s + 2, headW - 16, rowH - 4, 6);
     }
 
-    // connector + handle
+    // the connector + handle
     fill(PURPLE);
     rect(cx - 25, y0 + headH, 50, 9);
     fill(LILAC);
@@ -571,7 +562,7 @@ class Lightstick {
     strokeWeight(1.5);
     rect(cx - 21, y0 + headH + 8, 42, 58);
 
-    // dot size = total minutes that day; number = observation count
+    // dot size
     noStroke();
     fill(210, 169, 224);
     float dd = 16;
